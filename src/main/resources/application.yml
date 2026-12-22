@@ -18,3 +18,4 @@ springdoc:
 app:
   eval-enabled: ${EVAL_ENABLED:false}
   webhook-secret: ${WEBHOOK_SECRET:whsec_aiopen_r2_test}
+  jwt-secret: ${JWT_SECRET:local-only-secret-change-this-on-the-server}
