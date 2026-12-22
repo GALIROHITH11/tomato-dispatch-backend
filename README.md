@@ -10,8 +10,10 @@ Java 21, Spring Boot, PostgreSQL, Redis
 
 ## Status
 - [x] Project setup and database schema
-- [ ] Auth and roles
+- [x] Auth and roles
 - [ ] Orders and payment webhook
 - [ ] Rider locations and dispatch
 - [ ] Live tracking
 - [ ] AI support
+
+**Live:** https://tomato-dispatch-backend-0r50.onrender.com
