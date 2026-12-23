@@ -11,7 +11,7 @@ Java 21, Spring Boot, PostgreSQL, Redis
 ## Status
 - [x] Project setup and database schema
 - [x] Auth and roles
-- [ ] Orders and payment webhook
+- [x] Orders and payment webhook
 - [ ] Rider locations and dispatch
 - [ ] Live tracking
 - [ ] AI support
